@@ -1,0 +1,3 @@
+Go for a walk|true
+go gym|true
+have 8 glass of water|false
